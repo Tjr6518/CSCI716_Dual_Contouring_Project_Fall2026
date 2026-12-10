@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c87f888742785d146b082eb5d8ba798f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - line: {instanceID: 0}
+  - DistanceLabelPrefab: {fileID: 7452008534443021595, guid: 1e623ffaf3f808848b702f316541e0ab, type: 3}
+  - distance: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
