@@ -1,5 +1,7 @@
-# CSCI716_Dual_Contouring_Project_Fall2026  
-Using dual contouring to change the mesh of an object representing terrain in Unity.  
+# CSCI716_Dual_Contouring_Project_Fall2026
+Authors: Tyler Ronnenberg, Kenan Ahn, Jack Werremeyer
+
+Summary: Exploration of the dual contouring algorithm as a tool for generating and modifying meshes.
   
 controls:  
 Left click the terrain object to modify the terrain with the selected brush.  
